@@ -46,6 +46,18 @@
     "link": "https://doi.org/10.1109/ICASSP55912.2026.11460905"
   },
   {
+    "id": "title:almamaterstudiorumuniversitdibolognaarchivioistituzionaledellaricerca",
+    "aliases": [
+      "title:almamaterstudiorumuniversitdibolognaarchivioistituzionaledellaricerca"
+    ],
+    "title": "Alma Mater Studiorum Università di Bologna Archivio istituzionale della ricerca",
+    "authors": "A. Mater; Chu Chen; Kangning Cui; Pasquale Cascarano; Wei Tang; E. Piccolomini; Raymond H. Chan",
+    "venue": "Preprint",
+    "venueShort": "PREPRINT",
+    "category": "preprint",
+    "theme": "inverse"
+  },
+  {
     "id": "arxiv:2611.05206",
     "aliases": [
       "arxiv:2611.05206",
@@ -89,6 +101,21 @@
     "category": "preprint",
     "theme": "geometry",
     "link": "https://arxiv.org/abs/2602.01305"
+  },
+  {
+    "id": "arxiv:2611.30835",
+    "aliases": [
+      "arxiv:2611.30835",
+      "title:thekldivergenceisnevernegativeexceptinpytorch"
+    ],
+    "title": "The KL Divergence Is Never Negative, Except in PyTorch",
+    "authors": "Zhen Yang; Wei Tang; Chu Chen; Rui Qian; Yixuan Chen; Fan Yang; Kangning Cui",
+    "venue": "arXiv:2611.30835",
+    "venueShort": "arXiv",
+    "year": 2026,
+    "category": "preprint",
+    "theme": "inverse",
+    "link": "https://arxiv.org/abs/2611.30835"
   },
   {
     "id": "doi:10.1109/tbme.2025.3574238",
