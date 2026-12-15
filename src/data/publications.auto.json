@@ -46,6 +46,33 @@
     "link": "https://doi.org/10.1109/ICASSP55912.2026.11460905"
   },
   {
+    "id": "title:almamaterstudiorumuniversitdibolognaarchivioistituzionaledellaricerca",
+    "aliases": [
+      "title:almamaterstudiorumuniversitdibolognaarchivioistituzionaledellaricerca"
+    ],
+    "title": "Alma Mater Studiorum Università di Bologna Archivio istituzionale della ricerca",
+    "authors": "A. Mater; Chu Chen; Kangning Cui; Pasquale Cascarano; Wei Tang; E. Piccolomini; Raymond H. Chan",
+    "venue": "Preprint",
+    "venueShort": "PREPRINT",
+    "category": "preprint",
+    "theme": "inverse"
+  },
+  {
+    "id": "arxiv:2612.11489",
+    "aliases": [
+      "arxiv:2612.11489",
+      "title:cyclepairefcardiaccycleawareprototypereasoningoverventricularvolumechangesforleftventricularejectionfractionestimation"
+    ],
+    "title": "CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation",
+    "authors": "Yinhao Wu; Chu Chen; Sheng Zhou; Haiqing Li; Jian Xu; Hehuan Ma; Junzhou Huang",
+    "venue": "arXiv:2612.11489",
+    "venueShort": "arXiv",
+    "year": 2026,
+    "category": "preprint",
+    "theme": "inverse",
+    "link": "https://arxiv.org/abs/2612.11489"
+  },
+  {
     "id": "arxiv:2611.05206",
     "aliases": [
       "arxiv:2611.05206",
@@ -97,7 +124,7 @@
       "title:thekldivergenceisnevernegativeexceptinpytorch"
     ],
     "title": "The KL Divergence Is Never Negative, Except in PyTorch",
-    "authors": "Zhen Yang; Wei Tang; Chu Chen; Rui Qian; Yixuan Chen; Fan Yang; Kangning Cui",
+    "authors": "Zhen Yang; Wei Tang; Chu Chen; Rui Qian; Jeonseong Kim; Yixuan Chen; Jean-Michel Morel; Fan Yang; Kangning Cui",
     "venue": "arXiv:2611.30835",
     "venueShort": "arXiv",
     "year": 2026,
