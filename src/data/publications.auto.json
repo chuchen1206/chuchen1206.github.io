@@ -3,6 +3,7 @@
     "id": "doi:10.1016/j.neucom.2026.134277",
     "aliases": [
       "doi:10.1016/j.neucom.2026.134277",
+      "arxiv:2504.13432",
       "title:circularquasiconformaldeturbulencegeometrybasedrestorationfrommultipleturbulentframes"
     ],
     "title": "Circular quasiconformal deturbulence: Geometry-based restoration from multiple turbulent frames",
@@ -91,6 +92,21 @@
     "link": "https://arxiv.org/abs/2602.01303"
   },
   {
+    "id": "arxiv:2612.27629",
+    "aliases": [
+      "arxiv:2612.27629",
+      "title:solvingtheinverseproblemfortheblochmcconnellequationsinquantitativecestmri"
+    ],
+    "title": "Solving the Inverse Problem for the Bloch--McConnell Equations in Quantitative CEST MRI",
+    "authors": "Chu Chen; Raymond H. Chan; Graham Treece; Kannie W. Y. Chan; Carola-Bibiane Schönlieb; Davide Murari",
+    "venue": "arXiv:2612.27629",
+    "venueShort": "arXiv",
+    "year": 2026,
+    "category": "preprint",
+    "theme": "imaging",
+    "link": "https://arxiv.org/abs/2612.27629"
+  },
+  {
     "id": "arxiv:2602.01305",
     "aliases": [
       "arxiv:2602.01305",
@@ -112,7 +128,7 @@
       "title:thekldivergenceisnevernegativeexceptinpytorch"
     ],
     "title": "The KL Divergence Is Never Negative, Except in PyTorch",
-    "authors": "Zhen Yang; Wei Tang; Chu Chen; Rui Qian; Jeonseong Kim; Yixuan Chen; Jean-Michel Morel; Fan Yang; Kangning Cui",
+    "authors": "Zhen Yang; Wei Tang; Chu Chen; Rui Qian; Jeonseong Kim; Yixuan Chen; Jean-Michel Morel; Victor Pauca; Fan Yang; Kangning Cui",
     "venue": "arXiv:2611.30835",
     "venueShort": "arXiv",
     "year": 2026,
